@@ -1,4 +1,4 @@
-.host {
+:host {
   display: block;
 }
 
@@ -500,4 +500,104 @@ footer {
     flex-wrap: wrap;
   }
 
+}
+/* =========================================
+   11. CONTACT SECTION
+========================================= */
+
+.contact {
+  padding-bottom: 80px;
+}
+
+/* Contact Cards Container */
+
+.contact-details {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 25px;
+  max-width: 750px;
+  margin: 40px auto 15px;
+}
+
+/* Individual Contact Card */
+
+.contact-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex: 1;
+  min-width: 0;
+  padding: 25px;
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  text-align: left;
+  transition: all 0.3s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-5px);
+  border-color: #38bdf8;
+  box-shadow: 0 8px 25px #00000030;
+}
+
+/* Contact Icons */
+
+.contact-icon {
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #26364d;
+  border-radius: 10px;
+  color: #38bdf8;
+}
+
+/* IMPORTANT: Explicit SVG dimensions */
+
+.contact-icon svg {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+/* Contact Text */
+
+.contact-card-content h3 {
+  color: #f8fafc;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.contact-card-content a {
+  color: #94a3b8;
+  font-size: 13px;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  transition: color 0.3s ease;
+}
+
+.contact-card-content a:hover {
+  color: #38bdf8;
+}
+
+/* Email Button */
+
+.contact .primary-btn {
+  display: inline-block;
+  margin-top: 25px;
+}
+
+/* =========================================
+   12. FOOTER
+========================================= */
+
+footer {
+  background: #101827;
+  color: #94a3b8;
+  text-align: center;
+  padding: 25px;
 }

@@ -1,4 +1,7 @@
-/* You can add global styles to this file, and also import other style files */
+/* =========================================
+   GLOBAL STYLES
+========================================= */
+
 * {
   margin: 0;
   padding: 0;
@@ -7,10 +10,40 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 85px;
 }
 
 body {
   font-family: Arial, sans-serif;
   background: #0f172a;
   color: #f8fafc;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* Prevent horizontal overflow */
+
+html,
+body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* Links */
+
+a {
+  cursor: pointer;
+}
+
+/* Images */
+
+img {
+  max-width: 100%;
+}
+
+/* Selection */
+
+::selection {
+  background: #38bdf8;
+  color: #0f172a;
 }
